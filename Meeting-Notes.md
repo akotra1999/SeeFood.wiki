@@ -1,7 +1,10 @@
 Date: 10/18/2019
 
-Discussed usability of Zomato API and GeoLocation API. Established basic components of user interface and outlined some of the capabilities of seeFood. The application should have simple usability by the first iteration meeting with TA.
+Discussed the usability of Zomato API and GeoLocation API. Established basic components of user interface and outlined some of the capabilities of seeFood. The application should have simple usability by the first iteration meeting with TA.
 
+- Abhi, Faris, Brenden, and James will work on the UI
+
+- Kathryn, Henry, and Anna will be working on documentation
 
 Date: 10/11/2019
 
