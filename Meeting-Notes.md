@@ -8,7 +8,7 @@ Discussed the usability of Zomato API and GeoLocation API. Established basic com
 
 Date: 10/11/2019
 
-Our first iteration will be focused on the user interface. We discussed iteration meeting expectations and deliverables, and who will be responsible for which parts. Future meetings are tentatively scheduled as follows:
+Our first iteration will be focused on the user interface. We discussed iteration meeting expectations and deliverable, and who will be responsible for which parts. Future meetings are tentatively scheduled as follows:
 
 -10/11: begin project set up
 
