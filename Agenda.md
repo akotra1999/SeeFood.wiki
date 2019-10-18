@@ -1,5 +1,6 @@
 10/11:
+1. Build User Stories -> Split to each iteration -> Split works for each member
+2. MARS Roles - Moderator, Author, Reviewer, Scribe
+3. Team Members details
 
-Build User Stories -> Split to each iteration -> Split works for each member
-MARS Roles - Moderator, Author, Reviewer, Scribe
-Team Members details
+***
