@@ -1,4 +1,6 @@
-1: <Cuisine> (3) As a user, I want to be able to see restaurants of a specific cuisine to meet my tastes at any given time.
+1: UCCuisine:
+
+ (3) As a user, I want to be able to see restaurants of a specific cuisine to meet my tastes at any given time.
 
 2: <Price> (3) As a user, I want to be able to search for restaurants by price so I can dine within my budget.
 
@@ -12,4 +14,4 @@ As a user, I want to be able to see if a restaurant can deliver (From the restau
 The web app will display restaurants that fit search parameters in a card form, to show the information in a visually appealing and easy to understand format.
 
 6:<Location grab> (1)
-The application can access location of the user to find restaurants within a certain range.
+The application can access the location of the user to find restaurants within a certain range.
