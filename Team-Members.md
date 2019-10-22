@@ -12,3 +12,5 @@ James Dao: Junior Computer Science student at The University of Texas at Dallas.
 Brendan Frost: Junior Software Engineering student at the University of Texas at Dallas. Knowledge of Java, C, C#, and C++ programming languages.
 
 Faris Nasoetion Junior Computer Science student at the University of Texas at Dallas. Knowledge of Java, C, and C++ programming languages.
+
+Abhinav Kotra: Junior Computer Science student at the University of Texas at Dallas. Knowledge of Java, C, and C++ programming languages
