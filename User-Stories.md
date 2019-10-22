@@ -1,5 +1,4 @@
-1: UCCuisine:
-
+1: UC_Cuisine:
   * As a user, I want to be able to see restaurants of a specific cuisine to meet my tastes at any given time. (3)
 
 2: <Price> (3) As a user, I want to be able to search for restaurants by price so I can dine within my budget.
