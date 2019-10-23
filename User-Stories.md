@@ -1,12 +1,40 @@
-UC_1:
-* As an application, I want to display restaurants that fit search parameters in a card form, to show the information in a visually appealing and easy to understand format. (2)
-* As a web application, I want to be able to access the user's location so I can find restaurants within a user-specified range. (2)
-* As an application, I want to be able to gain access to the internet to help the user. (1)
-* As an application, I want to be able to gain access to the Zomato API to access its readily available restaurant data. (1)
+# User Stories
+# ============
 
-UC_2:  
-* As a user, I want to be able to see restaurants of a specific cuisine to meet my tastes at any given time. (3)
-* As a user, I want to be able to search for restaurants by price so I can dine within my budget. (3)
-* As a user, I want to be able to search for restaurants by distance (3)
-* As a user, I want to be able to see if a restaurant can deliver (From the restaurant, GrubHub, UberEats, etc.) (3)
-* As a user, I want to be able to access the seeFood application via the internet to find a place to eat. (1)
+## Iteration 1
+### 1: <Display Homepage> (3)
+As a user, I want to to see the homepage.
+
+### 2: <Display Result> (3)
+As a user, I want to see info regarding the chosen restaurant in a nice webpage.
+
+## Iteration 2
+### 3: <Cuisine> (1) 
+As a user, I want to be able to search by cuisine.
+
+### 4: <Price> (1) 
+As a user, I want to be able to search by price.
+
+### 5: <Display Submit> (1)
+As a user, I want to be able to go to result page by clicking submit button.
+
+### 6: <Distance> (1)
+As a user, I want to be able to search for restaurants by distance.
+
+### 7: <Display Info> (1)
+As a user, I want to see the name, address, and average rating of a restaurant that fits the search parameters.
+
+### 8: <Display Photo for Restaurant> (3)
+As a user, I want to see a photo of a restaurant that fits the search parameters.
+
+## Iteration 3
+### 9: <Host web app> (3)
+As a user, I want to access the web app in a browser.
+
+### 10: <Display Another Restaurant> (3)
+As a user, I want to ask for another recommendation if I don’t like the current one
+
+## Iteration 4
+### 11: <Get directions> (3)
+As a user, I want to get directions to the suggested restaurant
+
