@@ -16,7 +16,7 @@ V. [[Use Case Diagram]]
 
 VI. [[Progress Report]]
 
-VII. [[Contract]]
+VII. [[Team Contract]]
 
 
 
