@@ -1,5 +1,5 @@
-## Iteration 1  
-1: [Display Homepage] (3) (Done 10/20/19)   
+## Iteration 1    
+1: [Display Homepage] (3)   (Done 10/20/19)   
 As a user, I want to to see the homepage.
 
 2: [Display Result] (3) (Done 10/20/19)  
