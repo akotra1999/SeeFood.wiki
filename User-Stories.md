@@ -1,9 +1,17 @@
 ## Iteration 1    
-1: [Display Homepage] (3)   (Done 10/20/19)   
-As a user, I want to to see the homepage.
+1: **UI_01 (5 units)** (Completed: 10/20/2019) : As a user, I want to see the homepage.
 
-2: [Display Result] (3) (Done 10/20/19)  
-As a user, I want to see info regarding the chosen restaurant in a nice web-page.
+* As a user, I want the homepage to be intuitive for ease of use. (1)
+* As a user, I want to see the homepage to have access to the application. (1)
+* As a user, I want the interface to be resizable to fit the format of my mobile device. (2)
+* As an application, I want to give the user options to help narrow down the restaurant selection. (1)
+
+2:  **UI_02 (5 units)** (Completed: 10/20/2019): As a user, I want to see specific restaurant information to help me make a selection in a “card”.
+
+* As a card, I want to be able to display a photo of the restaurant to give the user a feel for the restaurant. (2)
+* As a card, I want to display the name of the restaurant and location for the user. (1)
+* As a card, I want to display the phone number of a restaurant to allow the user to ask any unanswered questions. (2)
+
 
 ## Iteration 2
 _3: [Cuisine] (1)_   
