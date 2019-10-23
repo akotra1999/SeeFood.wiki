@@ -1,10 +1,43 @@
-The goal of SeeFood is to develop a helpful web application for choosing a place to eat. It will require team members to work fluidly together. As part of the SeeFood team, I agree to:
+Group Contract
 
-* Be on time to iteration meetings and team meetings every other Friday at 4:30 pm in Founders Hall next to the cold room. 
-* Listen to ideas proposed by others
-* Communicate through the Discord any changes affecting the project
-* Actively participate in group meetings
-* Use commit messages appropriately
-* Use XP Development Process
+ 
+I agree to respond to messages in a timely manner. 
+
+I will get what work I am assigned to and turn it in on time. 
+
+If I’m sick and unable to meet up with my group or contribute to our discussions, then I will let my group members know ahead of time. 
+
+Each group member will agree on the content in our assignments before we turn it in.
+
+I will contact my group members if I’m having trouble with my assigned portion of the work. 
+
+If any type of emergency comes up which affects my ability to contribute to my group, I will notify them in advance. 
+
+I will be a proactive member of the group and will not shy away from sharing my thoughts and opinions. 
+
+I will be respectful and kind when communicating with my group members, especially when giving criticism. 
+
+Group meeting times and location will be unanimously agreed upon within our group.
+
+If I don’t understand something, I will reach out to my group members and ask for clarification. 
 
 
+I certify that I have read this and will abide by the rules. In the event that multiple clauses are broken from this contract by any member, the group will reach out to the professor and consequences will be dealt with by the offending group member(s). 
+
+
+Signed by:
+
+
+Kathryn Kingsley                        10/23/19
+
+Hung-Jui Guo                        	10/23/19
+
+Kwonyoung Lee                        	10/23/19
+
+James Dao                        	10/23/19
+
+Brendan Frost                        	10/23/19
+
+Faris Nasoetion                        	10/23/19
+
+Abhinav Kotra                        	10/23/19
