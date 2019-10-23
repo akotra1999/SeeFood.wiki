@@ -1,8 +1,8 @@
-## Iteration 1 - Done 10/20/19
+## Iteration 1 (Done 10/20/19)  
 1: [Display Homepage] (3)  
 As a user, I want to to see the homepage.
 
-2: [Display Result] (3) - Done 10/20/19
+2: [Display Result] (3) (Done 10/20/19)  
 As a user, I want to see info regarding the chosen restaurant in a nice web-page.
 
 ## Iteration 2
