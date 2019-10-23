@@ -15,7 +15,7 @@ _As a user, I want to be able to search by price._
 _5: [Display Submit] (1)_   
 _As a user, I want to be able to go to result page by clicking submit button._   
 
-_6: [Distance] (1)_
+_6: [Distance] (1)_  
 _As a user, I want to be able to search for restaurants by distance._   
 
 _7: [Display Info] (1)_   
