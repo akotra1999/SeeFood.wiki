@@ -1,3 +1,30 @@
+Date: 11/01/2019
+
+11/1 - setup servelet - Abhi  
+11/6 - Done API call, set up variable name - James, Brendan, Faris  
+11/8 - Start testing part and document after next Friday - Henry, Anna, Kathryn  
+
+Read Adbi’s code on his github profile: **WhoseMorePopular** source code(It will be used on our project):
+
+* Homepage.jsp:  
+1. Line33 doGet: get request from the web  
+1. Line41 doPost: User submit prize, distance... (Get user data)  
+1. Line47,48: request two parameters from user  
+1. Line127-145: set attribute to each parameters, and direct user to the result page. (resultPage.jsp)  
+1. Line149 getTweetData(enter query parameters value): Use client to creat a target object, and get request and data from tweeter.  
+
+* ResultPage.jsp:   
+1. Object type: {address}  
+1. Line52: Things show to the user
+
+* Store as Json file(object): Save as dictionary: {Name: “Abhi”, Cuisine: “...”}
+
+**Java Server Tutorial**: JSP, Post Request, Hosting AWS(next iteration).
+
+**How to run the code**: Run EclipseEE, get port number, and you can access the webpage from your local computer 
+
+**Testing Method**: Blackbox testing, unit testing, beta testing
+
 Date: 10/18/2019
 
 Discussed the usability of Zomato API and GeoLocation API. Established basic components of user interface and outlined some of the capabilities of seeFood. The application should have simple usability by the first iteration meeting with TA.
