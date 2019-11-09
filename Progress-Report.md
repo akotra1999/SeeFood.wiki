@@ -1,1 +1,1 @@
-![p1](https://user-images.githubusercontent.com/54946491/67418214-fcaf8300-f58f-11e9-8511-359533a06d51.png)
+![iteration2Progress](https://user-images.githubusercontent.com/54946491/68531008-5a9fd280-02d3-11ea-9f88-9f116a42364d.jpg)
