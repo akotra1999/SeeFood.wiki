@@ -1,41 +1,34 @@
 ## Iteration 1    
-1: **UI_01 (5 units)** (Completed: 10/20/2019) : As a user, I want to see the homepage.
+**UI_01 (5 units)** (Completed: 10/20/2019) : As a user, I want to see the homepage.
 
 * As a user, I want the homepage to be intuitive for ease of use. (1)
 * As a user, I want to see the homepage to have access to the application. (1)
 * As a user, I want the interface to be resizable to fit the format of my mobile device. (2)
 * As an application, I want to give the user options to help narrow down the restaurant selection. (1)
 
-2:  **UI_02 (5 units)** (Completed: 10/20/2019): As a user, I want to see specific restaurant information to help me make a selection in a “card”.
+**UI_02 (5 units)** (Completed: 10/20/2019): As a user, I want to see specific restaurant information to help me make a selection in a “card”.
 
 * As a card, I want to be able to display a photo of the restaurant to give the user a feel for the restaurant. (2)
 * As a card, I want to display the name of the restaurant and location for the user. (1)
 * As a card, I want to display the phone number of a restaurant to allow the user to ask any unanswered questions. (2)
 
-
 ## Iteration 2
-_3: [Cuisine] (1)_   
-_As a user, I want to be able to search by cuisine._   
+**UI_03 (6 units):** As a user, I want to be able to see the resulting restaurant card by pressing a submit button.
+* As a developer, I want to create a button object that returns a request. (1)
+* As a developer, I want to parse requested information into a card format that is user friendly. (2)
 
-_4: [Price] (1)_
-_As a user, I want to be able to search by price._   
+**API_01 (5 units):** As a user, I want options to help me narrow down my restaurant search.
+* As a developer, I want to utilize GeoLocation API to retrieve the user’s location and return restaurants within a certain distance. (1)
+* As a developer, I want to use the Zomato API to allow the web app to return selection based on type of cuisine. (2)
+* As a developer, I want to use the Zomato API to allow the user to see selections of a user-specified price. (2)
+* As a developer, I want to be able to convert the user's distance in miles to kilometers to work properly with GeoLocation API. (1)
 
-_5: [Display Submit] (1)_   
-_As a user, I want to be able to go to result page by clicking submit button._   
+**ST_01 (4 units):** As a web application, I need to handle complex requests to meet the needs of the user.
+* As a developer, I need to compile a servlet. (1)
+* As a developer, I need to create a deployment descriptor to be able to run the project on the servlet.  (1)
+* As a user, I want to be able to access the web application in a browser. (1)
 
-_6: [Distance] (1)_  
-_As a user, I want to be able to search for restaurants by distance._   
-
-_7: [Display Info] (1)_   
-_As a user, I want to see the name, address, and average rating of a restaurant that fits the search parameters._   
-
-_8: [Display Photo for Restaurant] (3)_   
-_As a user, I want to see a photo of a restaurant that fits the search parameters._   
-
-## Iteration 3
-**9: [Host web app] (3)**   
-**As a user, I want to access the web app in a browser.**   
-
+## Iteration 3 
 **10: [Display Another Restaurant] (3)**   
 **As a user, I want to ask for another recommendation if I don’t like the current one**   
 
