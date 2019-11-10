@@ -1,6 +1,20 @@
-Date: 11/01/2019
+### **Date: 11/08/2019**
 
-11/1 - setup servelet - Abhi  
+11/13 - Iteration II meeting
+
+Prepare for the meeting:
+* Go through project detail setting to make sure everyone is on the same page.
+* Demonstrate unit testing and black box testing
+* Assign roles to each group member for the meeting:
+1. MARS Roles and Progress Report -- Kathryn Kingsley
+1. User Stories -- Kwonyoung Lee
+1. Major Breakthroughs & Risk and technical issue -- Faris Nasoetion
+1. Code Demonstration -- Abhinav Kotra, Brendan Frost and James Dao
+1. Testing Demonstration & Wiki Pages Tour -- Hung-Jui Guo and Abhinav Kotra
+
+### **Date: 11/01/2019**
+
+11/1 - Setup servelet - Abhi  
 11/6 - Done API call, set up variable name - James, Brendan, Faris  
 11/8 - Start testing part and document after next Friday - Henry, Anna, Kathryn  
 
@@ -25,7 +39,7 @@ Read Adbi’s code on his github profile: **WhoseMorePopular** source code(It wi
 
 **Testing Method**: Blackbox testing, unit testing, beta testing
 
-Date: 10/18/2019
+### **Date: 10/18/2019**
 
 Discussed the usability of Zomato API and GeoLocation API. Established basic components of user interface and outlined some of the capabilities of seeFood. The application should have simple usability by the first iteration meeting with TA.
 
@@ -33,7 +47,7 @@ Discussed the usability of Zomato API and GeoLocation API. Established basic com
 
 - Kathryn, Henry, and Anna will be working on documentation
 
-Date: 10/11/2019
+### **Date: 10/11/2019**
 
 Our first iteration will be focused on the user interface. We discussed iteration meeting expectations and deliverable, and who will be responsible for which parts. Future meetings are tentatively scheduled as follows:
 
