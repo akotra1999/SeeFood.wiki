@@ -8,15 +8,13 @@ I. [[Team Members]]
 
 II. [[User Stories]]
 
-III. [[Agenda]]
+III. [[Meeting Notes]]
 
-IV. [[Meeting Notes]]
+IV. [[Use Case Diagram]]
 
-V. [[Use Case Diagram]]
+V. [[Progress Report]]
 
-VI. [[Progress Report]]
-
-VII. [[Team Contract]]
+VI. [[Team Contract]]
 
 
 
