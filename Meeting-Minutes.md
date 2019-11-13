@@ -1,6 +1,19 @@
-### **Date: 11/08/2019**
+### **Date: 11/13/2019 Iteration II meeting**
 
-11/13 - Iteration II meeting
+* Talk about each **MARS Roles** of this meeting: Moderator, Authors, Reviewers and Scribes
+* Present the **user stories** for this iteration II and next iteration III
+* Present **major breakthrough** of this project 
+* Present the **risk** and **risk management actions** of this project include: 
+  1. Inaccurate Estimations about project costs, scheduling, and time to complete
+  1. Unforeseen Technical Complexity
+  1. Data Loss
+  1. User Interface Usability Issues
+  1. Personnel Loss
+* Present the **technical issues** we faced in this project
+* Demonstrate our app to the users including **homepage** and **result page**
+* Demonstrate **unit testing** and **black box testing** for our app 
+
+### **Date: 11/08/2019**
 
 Prepare for the meeting:
 * Go through project detail setting to make sure everyone is on the same page.
