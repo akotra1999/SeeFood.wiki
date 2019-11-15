@@ -8,7 +8,7 @@ I. [[Team Members]]
 
 II. [[User Stories]]
 
-III. [[Meeting Notes]]
+III. [[Meeting Minutes]]
 
 IV. [[Use Case Diagram]]
 
