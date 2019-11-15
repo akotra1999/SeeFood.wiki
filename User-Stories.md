@@ -32,6 +32,9 @@
 **10: [Display Another Restaurant] (3)**   
 **As a user, I want to ask for another recommendation if I don’t like the current one**   
 
-**11: [Get directions] (3)**   
+**11: [Get Location] (3)**   
+**As a user, I want to get recommendations for restaurants outside of Dallas**   
+
+**12: [Get directions] (3)**   
 **As a user, I want to get directions to the suggested restaurant**   
 
