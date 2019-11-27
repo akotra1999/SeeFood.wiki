@@ -29,12 +29,21 @@
 * As a user, I want to be able to access the web application in a browser. (1)
 
 ## Iteration 3 
-**10: [Display Another Restaurant] (3)**   
-**As a user, I want to ask for another recommendation if I don’t like the current one**   
+**API_02 (5 units):** As a user, I want to be able to display a second restaurant option if I don’t like the first selection. 
+* As a developer, I need to create a “Choose another restaurant” button. (1)
+* As a developer, I want the second restaurant choice to be based off the highest rating. (2)
 
-**11: [Get Location] (3)**   
-**As a user, I want to get recommendations for restaurants outside of Dallas**   
+**API_03 (8 units):** As a user, I want to select restaurants only within a certain mileage from my location
+* As a developer, I want to utilize the GeoLocation API to access the user’s location. (1)
+* As a developer, I want to utilize the GeoLocation API to see the distance of a chosen restaurant from the user. (1)
 
-**12: [Get directions] (3)**   
-**As a user, I want to get directions to the suggested restaurant**   
+**UI_04 (2 units):** As a user, I want to be able to see any necessary information not provided.
+* As a developer, I want to create a “More information” button on the restaurant card. (2)
+* As an application, I want the “More information” button to be linked directly to the Zomato API. (1)
+
+**API_04 (10 units):** As a user, I want to get directions to the suggested restaurant to make my experience simpler using SeeFood.
+* As a developer, I want to use the GeoLocation API to access both the location of the user and the location of the restaurant. (1)
+* As a developer, I want to use the Zomato API to pull the address of the restaurant. (1)
+* As an application, I want to provide directions using the GeoLocation API. (2) 
+
 
