@@ -1,3 +1,16 @@
+### **Date: 12/2/2019 Iteration III meeting**
+* Talk about each **MARS Roles** of this meeting: Moderator, Authors, Reviewers and Scribes
+* Present the **user stories** for whole project
+* Present the **risk** and **risk management actions** of this project include: 
+  1. Inaccurate Estimations about project costs, scheduling, and time to complete
+  1. Unforeseen Technical Complexity
+  1. Data Loss
+  1. User Interface Usability Issues
+  1. Personnel Loss
+* Demonstrate our app to the users including **homepage** and **result page**
+* Demonstrate **unit testing** and **black box testing** for our app
+* Show our github page to the user
+
 ### **Date: 11/13/2019 Iteration II meeting**
 
 * Talk about each **MARS Roles** of this meeting: Moderator, Authors, Reviewers and Scribes
